@@ -1,0 +1,19 @@
+{
+  "name": "feedhood-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo run:ios",
+    "android": "expo run:android"
+  },
+  "dependencies": {
+    "@types/react": "~18.2.79",
+    "expo": "^54.0.30",
+    "expo-router": "^3.5.22",
+    "react": "18.2.0",
+    "react-native": "0.74.3",
+    "typescript": "~5.3.3"
+  }
+}

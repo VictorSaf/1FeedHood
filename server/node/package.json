@@ -1,0 +1,24 @@
+{
+  "name": "feedhood-node-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=../../.env.example --watch ./src/index.ts",
+    "build": "tsc -p .",
+    "start": "node ./dist/index.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@fastify/multipart": "8.3.0",
+    "csv-parse": "5.5.6",
+    "fastify": "4.28.1",
+    "pg": "8.13.1",
+    "pino": "9.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.11.30",
+    "@types/pg": "^8.16.0",
+    "typescript": "5.6.3"
+  }
+}

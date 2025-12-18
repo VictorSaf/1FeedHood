@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "FeedHood",
+    "slug": "feedhood",
+    "scheme": "feedhood",
+    "orientation": "portrait",
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios", "android", "web"],
+    "ios": {"supportsTablet": false},
+    "android": {"adaptiveIcon": {"foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#000000"}},
+    "web": {"bundler": "metro"}
+  }
+}
